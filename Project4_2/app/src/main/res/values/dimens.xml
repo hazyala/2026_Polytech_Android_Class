@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="margin_s">10dp</dimen>
+    <dimen name="margin_m">20dp</dimen>
+    <dimen name="margin_l">30dp</dimen>
+    <dimen name="text_s">10sp</dimen>
+    <dimen name="text_m">20sp</dimen>
+    <dimen name="text_l">25sp</dimen>
+</resources>
